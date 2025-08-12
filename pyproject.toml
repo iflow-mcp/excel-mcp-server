@@ -1,5 +1,5 @@
 [project]
-name = "excel-mcp-server"
+name = "iflow-mcp_excel-mcp-server"
 version = "0.1.7"
 description = "Excel MCP Server for manipulating Excel files"
 readme = "README.md"
